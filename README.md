@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# brightcart-profitability-roas-portfolio
-=======
 # BrightCart Profitability and Marketing ROAS Analysis
 
 A portfolio-style analytics project analyzing BrightCart's unit economics and marketing efficiency across **product categories**, **sales channels**, and **ad platforms**.
@@ -57,4 +54,3 @@ pip install -r requirements.txt
 ```
 
 Open `notebooks/01_brightcart_profitability_roas.ipynb` (or run the python script version included).
->>>>>>> 368fd68 (BrightCart profitability and ROAS analysis (portfolio))
