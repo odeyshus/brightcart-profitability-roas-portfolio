@@ -1,10 +1,10 @@
 # BrightCart Profitability and Marketing ROAS Analysis
 
-A portfolio-style analytics project analyzing BrightCart's unit economics and marketing efficiency across **product categories**, **sales channels**, and **ad platforms**.
+An analysis of BrightCart's profit per order and marketing return, broken down by product category, sales channel and ad platform.
 
 ## Business questions
 
-1. Which product categories are truly profitable after costs, discounts, and returns?
+1. Which product categories make a profit after costs, discounts and returns?
 2. Which sales channels have the best profit per order after platform and transaction fees?
 3. What is the return rate by category and channel, and how much revenue is lost to returns?
 4. Which marketing platforms deliver the best ROAS?
@@ -53,4 +53,4 @@ source .venv/bin/activate  # on Windows use .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Open `notebooks/01_brightcart_profitability_roas.ipynb` (or run the python script version included).
+Then open `notebooks/01_brightcart_profitability_roas.ipynb`, or run the script version, `notebooks/01_brightcart_profitability_roas.py`.

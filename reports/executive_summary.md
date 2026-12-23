@@ -1,6 +1,6 @@
 # Executive summary
 
-This report summarizes profitability and marketing performance using three datasets.
+Profit and marketing results from the orders, products and marketing datasets.
 
 ## Summary metrics
 
@@ -13,6 +13,6 @@ This report summarizes profitability and marketing performance using three datas
 
 ## Recommended next steps
 
-- Double down on the best profit-per-order channel and the highest margin categories.
+- Put more into the channel with the best profit per order and the categories with the highest margins.
 - Audit return drivers for the highest return-rate category-channel combinations.
-- Re-allocate marketing budget away from the lowest-ROAS platform-months first.
+- Move marketing budget away from the platform-months with the lowest ROAS first.
