@@ -45,12 +45,27 @@ Processed tables are in `data/processed/`:
 
 ## How to run
 
-Create a virtual environment, install requirements, then run the notebook:
+Create a virtual environment and install the requirements, then run the script from the `notebooks` folder.
+
+**macOS or Linux**
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate  # on Windows use .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
+cd notebooks
+PYTHONPATH=.. python 01_brightcart_profitability_roas.py
 ```
 
-Then open `notebooks/01_brightcart_profitability_roas.ipynb`, or run the script version, `notebooks/01_brightcart_profitability_roas.py`.
+**Windows PowerShell**
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+cd notebooks
+$env:PYTHONPATH = ".."
+python 01_brightcart_profitability_roas.py
+```
+
+The script builds the tables in memory and prints nothing. The finished tables are in `data/processed/`.
